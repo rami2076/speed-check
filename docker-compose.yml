@@ -1,0 +1,6 @@
+version: "3.9"
+services:
+  speedtest:
+    build: speedtest
+    ports:
+      - "18080:8080"
